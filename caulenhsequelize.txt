@@ -1,0 +1,7 @@
+npm install --save-dev sequelize-cli@6.6.2
+npm install sequelize mysql2
+cd ra src
+npx sequelize-cli init
+
+
+npm install --save mysql2
