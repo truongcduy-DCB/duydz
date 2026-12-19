@@ -13,6 +13,10 @@ let getHomePage = async (req, res) => {
   }
 };
 
+let getCRUD = (req, res) => {
+  return res.send("hellllll");
+};
 module.exports = {
   getHomePage: getHomePage,
+  getCRUD: getCRUD,
 };
