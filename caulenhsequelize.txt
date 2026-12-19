@@ -5,3 +5,8 @@ npx sequelize-cli init
 
 
 npm install --save mysql2
+
+
+
+--bcrypt 
+npm install --save bcrypt
